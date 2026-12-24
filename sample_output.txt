@@ -1,0 +1,13 @@
+PYTHON CALCULATOR
+
+Enter expression (e.g. 12 * 5): 25 + 15
+Result: 40
+
+Enter expression (e.g. 12 * 5): 9 / 3
+Result: 3
+
+Enter expression (e.g. 12 * 5): 2 ** 5
+Result: 32
+
+Enter expression (e.g. 12 * 5): 10 / 0
+Error: Cannot divide by zero
